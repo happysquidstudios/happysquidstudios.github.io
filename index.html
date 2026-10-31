@@ -166,6 +166,13 @@ a.m-box:focus-visible svg{fill:var(--teal-bright);}
   .m-box svg{width:32px;height:32px;}
 }
 
+
+/* --- the sitting character: perched on the top edge of the team panel, legs over the photos --- */
+.tp-sitter{position:absolute;z-index:4;left:86%;width:clamp(130px,16vw,240px);aspect-ratio:480/632;
+  top:0;transform:translate(-50%,-76%);pointer-events:none;}      /* sits on Owen's slice; 76% = his seat line on the frame edge */
+.tp-sitter video,.tp-sitter img{display:block;width:100%;height:100%;}
+@media (max-width:760px){.tp-sitter{width:112px;}}
+
 /* --- join / footer --- */
 .m-join{padding:140px 0 120px;text-align:left;}
 .m-join-copy{max-width:44ch;font-size:1.15rem;color:rgba(244,244,239,.8);margin:0;}
@@ -285,6 +292,9 @@ a.m-box:focus-visible svg{fill:var(--teal-bright);}
 <section class="m-team" id="team">
   <div class="section-inner">
     <div class="tp">
+      <div class="tp-sitter" aria-hidden="true">
+        <video autoplay loop muted playsinline poster="" preload="auto"><source src="assets/sitter/sitter.webm" type="video/webm"></video>
+      </div>
       <div class="tp-panel">
         <a class="tp-slice tp-s0" href="team/profile.html?p=martin-wilkinson" style="--z:2.3;--ox:40%;--oy:16%">
           <img src="assets/team/martin-wilkinson.jpg" alt="Martin Wilkinson, Founder, creative director" loading="lazy">
@@ -354,6 +364,11 @@ a.m-box:focus-visible svg{fill:var(--teal-bright);}
 </div>
 
 
+<script>
+/* Safari can't show transparent WebM: swap in the animated WebP there */
+(function(){var ua=navigator.userAgent;if(/Safari/.test(ua)&&!/Chrome|Chromium|Edg|OPR/.test(ua)){
+  var w=document.querySelector('.tp-sitter');if(w)w.innerHTML='<img src="assets/sitter/sitter.webp" alt="">';}})();
+</script>
 <script src="script.js"></script>
 <!-- GSAP (free, no build step): core + ScrollTrigger -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
