@@ -185,6 +185,22 @@ const TEAM_DATA = {
     }
   },
 
+  "shiqi-wang": {
+    name: "Shiqi Wang",
+    role: "Environment Artist",
+    group: "pool",
+    initials: "SW",
+    colorA: "#FF5C7A",
+    colorB: "#FFB199",
+    photo: "assets/team/shiqi-wang.jpg",
+    photoPos: "65% 10%",
+    quote: "Add a short, fun quote from Shiqi here.",
+    bio: [
+      "Bio coming soon — edit team-data.js to add Shiqi's story."
+    ],
+    socials: {}
+  },
+
   "neil": {
     name: "Neil Maven",
     role: "Programmer",
@@ -229,6 +245,6 @@ const TEAM_DATA = {
 const TEAM_ORDER = [
   "martin-wilkinson", "brad-beals", "darren-scott",
   "arron-mcnab", "ren-speirs", "owen-jones", "neil",
-  "hardy-lee", "setonji-hotonu", "juan-esteban-garcia",
+  "hardy-lee", "setonji-hotonu", "juan-esteban-garcia", "shiqi-wang",
   "guy-naylor", "ben-canwell"
 ];
