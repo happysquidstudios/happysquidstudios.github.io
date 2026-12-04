@@ -22,6 +22,11 @@
              or low in the frame. Defaults to "50% 28%".
    ========================================================================== */
 
+/* Bios switch. false = profile pages hide everyone's bio paragraphs, and any
+   quote still on the "Add a short, fun quote..." placeholder. The text below
+   is kept, so switching back to true brings it all back. */
+const SHOW_BIOS = false;
+
 const TEAM_DATA = {
 
   "martin-wilkinson": {
@@ -225,7 +230,7 @@ const TEAM_DATA = {
   "owen-jones": {
     name: "Owen Jones",
     role: "Audio",
-    group: "core",
+    group: "pool",
     initials: "OJ",
     colorA: "#8E9C9A",
     colorB: "#2FBFA4",
@@ -233,8 +238,7 @@ const TEAM_DATA = {
     photoPos: "50% 15%",
     quote: "Add a short, fun quote from Owen here.",
     bio: [
-      "Bio coming soon — edit team-data.js to add Owen's story.",
-      "Moved from the Ink Pool into the tank full-time — update this bio to reflect that."
+      "Bio coming soon — edit team-data.js to add Owen's story."
     ],
     socials: {}
   }
@@ -244,7 +248,7 @@ const TEAM_DATA = {
 /* Order controls prev/next navigation on each profile page */
 const TEAM_ORDER = [
   "martin-wilkinson", "brad-beals", "darren-scott",
-  "arron-mcnab", "ren-speirs", "owen-jones", "neil",
-  "hardy-lee", "setonji-hotonu", "juan-esteban-garcia", "shiqi-wang",
+  "ren-speirs", "neil",
+  "arron-mcnab", "hardy-lee", "setonji-hotonu", "juan-esteban-garcia", "shiqi-wang", "owen-jones",
   "guy-naylor", "ben-canwell"
 ];
